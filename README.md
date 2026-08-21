@@ -1,2 +1,0 @@
-# AI-POWERED-RECOMMENDATION-SYSTEMS-A-PYTHON-BASED-ANALYSIS
-This study develops and evaluates an AI-based e-commerce recommendation system using 150,000 user-item interactions. SVD, KNN, Content-Based Filtering, NCF and a Hybrid model are implemented in Python and integrated into Streamlit. The Hybrid model achieves the lowest RMSE (1.0514) and MAE (0.9048), demonstrating improved rating prediction.
